@@ -1,0 +1,1 @@
+Valle: Changed instantsearch.js to not automatically search in no-auto-search branch
